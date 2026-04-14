@@ -1,0 +1,289 @@
+{
+  "graph": {
+    "nodes": [
+      {
+        "id": "src/api",
+        "label": "api",
+        "type": "module"
+      },
+      {
+        "id": "src/auth",
+        "label": "auth",
+        "type": "module"
+      },
+      {
+        "id": "src/db",
+        "label": "db",
+        "type": "module"
+      },
+      {
+        "id": "src/services",
+        "label": "services",
+        "type": "module"
+      },
+      {
+        "id": "src/utils",
+        "label": "utils",
+        "type": "module"
+      }
+    ],
+    "edges": [
+      {
+        "source": "src/api/users.routes.ts",
+        "target": "src/auth/index.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/api/users.routes.ts",
+            "line": 1,
+            "symbol": "authenticate"
+          }
+        ]
+      },
+      {
+        "source": "src/api/users.routes.ts",
+        "target": "src/services/user.service.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/api/users.routes.ts",
+            "line": 2,
+            "symbol": "UserService"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/index.ts",
+        "target": "src/auth/middleware.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/index.ts",
+            "line": 1,
+            "symbol": "authenticate"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/index.ts",
+        "target": "src/auth/jwt.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/index.ts",
+            "line": 2,
+            "symbol": "signToken"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/index.ts",
+        "target": "src/auth/types.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/index.ts",
+            "line": 3,
+            "symbol": "AuthUser"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/jwt.ts",
+        "target": "src/utils/config.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/jwt.ts",
+            "line": 1,
+            "symbol": "getConfig"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/jwt.ts",
+        "target": "src/auth/types.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/jwt.ts",
+            "line": 2,
+            "symbol": "JWTPayload"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/middleware.ts",
+        "target": "src/auth/jwt.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/middleware.ts",
+            "line": 1,
+            "symbol": "verifyToken"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/middleware.ts",
+        "target": "src/db/users.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/middleware.ts",
+            "line": 2,
+            "symbol": "findUserById"
+          }
+        ]
+      },
+      {
+        "source": "src/auth/middleware.ts",
+        "target": "src/auth/types.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/auth/middleware.ts",
+            "line": 3,
+            "symbol": "AuthUser"
+          }
+        ]
+      },
+      {
+        "source": "src/db/connection.ts",
+        "target": "src/utils/config.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/db/connection.ts",
+            "line": 1,
+            "symbol": "getConfig"
+          }
+        ]
+      },
+      {
+        "source": "src/db/index.ts",
+        "target": "src/db/users.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/db/index.ts",
+            "line": 1,
+            "symbol": "findUserById"
+          }
+        ]
+      },
+      {
+        "source": "src/db/index.ts",
+        "target": "src/db/connection.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/db/index.ts",
+            "line": 2,
+            "symbol": "getConnection"
+          }
+        ]
+      },
+      {
+        "source": "src/db/users.ts",
+        "target": "src/db/connection.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/db/users.ts",
+            "line": 1,
+            "symbol": "getConnection"
+          }
+        ]
+      },
+      {
+        "source": "src/db/users.ts",
+        "target": "src/auth/types.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/db/users.ts",
+            "line": 2,
+            "symbol": "AuthUser"
+          }
+        ]
+      },
+      {
+        "source": "src/services/user.service.ts",
+        "target": "src/db/index.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/services/user.service.ts",
+            "line": 1,
+            "symbol": "findUserById"
+          }
+        ]
+      },
+      {
+        "source": "src/services/user.service.ts",
+        "target": "src/auth/index.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/services/user.service.ts",
+            "line": 2,
+            "symbol": "signToken"
+          }
+        ]
+      },
+      {
+        "source": "src/services/user.service.ts",
+        "target": "src/auth/types.ts",
+        "type": "import",
+        "weight": 1,
+        "references": [
+          {
+            "file": "src/services/user.service.ts",
+            "line": 3,
+            "symbol": "AuthUser"
+          }
+        ]
+      }
+    ],
+    "layers": [
+      {
+        "name": "layer-1",
+        "modules": [
+          "src/api"
+        ]
+      },
+      {
+        "name": "layer-2",
+        "modules": [
+          "src/services"
+        ]
+      },
+      {
+        "name": "layer-3",
+        "modules": [
+          "src/auth",
+          "src/db",
+          "src/utils"
+        ]
+      }
+    ]
+  }
+}

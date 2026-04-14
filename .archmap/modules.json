@@ -1,0 +1,173 @@
+{
+  "modules": [
+    {
+      "id": "src/api",
+      "name": "api",
+      "path": "src/api",
+      "type": "directory",
+      "language": "typescript",
+      "files": [
+        "src/api/health.routes.ts",
+        "src/api/users.routes.ts"
+      ],
+      "publicApi": {
+        "exports": [
+          {
+            "name": "healthRoutes",
+            "type": "constant",
+            "line": 1
+          },
+          {
+            "name": "userRoutes",
+            "type": "constant",
+            "line": 6
+          }
+        ]
+      },
+      "internalDependencies": [
+        "src/auth",
+        "src/services"
+      ],
+      "externalDependencies": []
+    },
+    {
+      "id": "src/auth",
+      "name": "auth",
+      "path": "src/auth",
+      "type": "directory",
+      "language": "typescript",
+      "files": [
+        "src/auth/index.ts",
+        "src/auth/jwt.ts",
+        "src/auth/middleware.ts",
+        "src/auth/types.ts"
+      ],
+      "publicApi": {
+        "exports": [
+          {
+            "name": "authenticate",
+            "type": "unknown",
+            "line": 1
+          },
+          {
+            "name": "requireRole",
+            "type": "unknown",
+            "line": 1
+          },
+          {
+            "name": "signToken",
+            "type": "unknown",
+            "line": 2
+          },
+          {
+            "name": "verifyToken",
+            "type": "unknown",
+            "line": 2
+          },
+          {
+            "name": "AuthUser",
+            "type": "unknown",
+            "line": 3
+          },
+          {
+            "name": "JWTPayload",
+            "type": "unknown",
+            "line": 3
+          }
+        ]
+      },
+      "internalDependencies": [
+        "src/utils",
+        "src/db"
+      ],
+      "externalDependencies": []
+    },
+    {
+      "id": "src/db",
+      "name": "db",
+      "path": "src/db",
+      "type": "directory",
+      "language": "typescript",
+      "files": [
+        "src/db/connection.ts",
+        "src/db/index.ts",
+        "src/db/users.ts"
+      ],
+      "publicApi": {
+        "exports": [
+          {
+            "name": "findUserById",
+            "type": "unknown",
+            "line": 1
+          },
+          {
+            "name": "createUser",
+            "type": "unknown",
+            "line": 1
+          },
+          {
+            "name": "getConnection",
+            "type": "unknown",
+            "line": 2
+          }
+        ]
+      },
+      "internalDependencies": [
+        "src/utils",
+        "src/auth"
+      ],
+      "externalDependencies": []
+    },
+    {
+      "id": "src/services",
+      "name": "services",
+      "path": "src/services",
+      "type": "directory",
+      "language": "typescript",
+      "files": [
+        "src/services/user.service.ts"
+      ],
+      "publicApi": {
+        "exports": [
+          {
+            "name": "UserService",
+            "type": "class",
+            "line": 5
+          }
+        ]
+      },
+      "internalDependencies": [
+        "src/db",
+        "src/auth"
+      ],
+      "externalDependencies": []
+    },
+    {
+      "id": "src/utils",
+      "name": "utils",
+      "path": "src/utils",
+      "type": "directory",
+      "language": "typescript",
+      "files": [
+        "src/utils/config.ts",
+        "src/utils/logger.ts"
+      ],
+      "publicApi": {
+        "exports": [
+          {
+            "name": "getConfig",
+            "type": "function",
+            "line": 7
+          },
+          {
+            "name": "log",
+            "type": "function",
+            "line": 1
+          }
+        ]
+      },
+      "internalDependencies": [],
+      "externalDependencies": []
+    }
+  ]
+}

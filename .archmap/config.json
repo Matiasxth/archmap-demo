@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "exclude": [
+    "node_modules",
+    "dist",
+    "build",
+    ".git",
+    "vendor",
+    "__pycache__",
+    ".venv",
+    "coverage"
+  ],
+  "moduleRoots": [
+    "src",
+    "lib",
+    "app",
+    "packages"
+  ],
+  "languages": [
+    "typescript",
+    "javascript",
+    "python",
+    "go",
+    "rust",
+    "java"
+  ],
+  "gitHistory": {
+    "maxCommits": 1000,
+    "minCoChangeConfidence": 0.7,
+    "trendWindow": 100
+  },
+  "agentIntegration": {
+    "updateClaudeMd": true,
+    "updateCursorRules": false
+  },
+  "ruleOverrides": {}
+}

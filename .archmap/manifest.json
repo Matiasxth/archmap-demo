@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 2,
+  "version": "0.9.0",
+  "generatedAt": "2026-04-14T02:35:04.202Z",
+  "generatedBy": "archmap@0.9.0",
+  "repoRoot": "C:\\Users\\Clever\\Documents\\archmap-demo",
+  "languages": [
+    "typescript"
+  ],
+  "scanDuration": 1915,
+  "stats": {
+    "totalFiles": 12,
+    "totalModules": 5,
+    "totalDependencies": 18,
+    "totalRules": 15,
+    "totalContracts": 0,
+    "totalObservations": 10,
+    "totalConventions": 5,
+    "totalStrongRules": 0,
+    "parsing": {
+      "ast": 12,
+      "regex": 0,
+      "pct": 100,
+      "regexFiles": []
+    }
+  },
+  "health": {
+    "overall": 100,
+    "trend": "stable",
+    "breakdown": {
+      "observations": {
+        "total": 10
+      },
+      "conventions": {
+        "total": 5,
+        "violations": 0
+      },
+      "rules": {
+        "total": 0,
+        "violations": 0
+      }
+    },
+    "moduleScores": [
+      {
+        "moduleId": "src/api",
+        "score": 100,
+        "violations": 0
+      },
+      {
+        "moduleId": "src/auth",
+        "score": 100,
+        "violations": 0
+      },
+      {
+        "moduleId": "src/db",
+        "score": 100,
+        "violations": 0
+      },
+      {
+        "moduleId": "src/services",
+        "score": 100,
+        "violations": 0
+      },
+      {
+        "moduleId": "src/utils",
+        "score": 100,
+        "violations": 0
+      }
+    ]
+  }
+}
